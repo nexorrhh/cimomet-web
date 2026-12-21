@@ -1,0 +1,44 @@
+{
+  "name": "cimomet-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "payload": "payload --use-swc",
+    "cms:types": "payload generate:types --use-swc",
+    "cms:importmap": "payload generate:importmap --use-swc",
+    "cms:seed": "payload run scripts/cargar-novedades-iniciales.ts --use-swc",
+    "postinstall": "node scripts/parche-payload-rutas.mjs",
+    "cms:test": "payload run scripts/probar-permisos.ts --use-swc"
+  },
+  "dependencies": {
+    "@payloadcms/db-sqlite": "3.97.0",
+    "@payloadcms/next": "3.97.0",
+    "@payloadcms/richtext-lexical": "3.97.0",
+    "@payloadcms/translations": "3.97.0",
+    "@payloadcms/ui": "3.97.0",
+    "graphql": "16.11.0",
+    "next": "16.4.6",
+    "payload": "3.97.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@swc-node/register": "1.12.1",
+    "@swc/core": "1.16.32",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

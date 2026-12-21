@@ -1,0 +1,1722 @@
+[
+ {
+  "id": "celda-algodon-vicentin",
+  "category": "area-de-montaje",
+  "title": "Celda algodon Vicentin",
+  "src": "/obras/celda-algodon-vicentin.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "celda-de-algodon-vicentin",
+  "category": "area-de-montaje",
+  "title": "Celda algodon Vicentin",
+  "src": "/obras/celda-de-algodon-vicentin.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "construccion-y-montaje-planta-cemento-avellaneda",
+  "category": "area-de-montaje",
+  "title": "Construccion y Montaje Planta Cemento Avellaneda",
+  "src": "/obras/construccion-y-montaje-planta-cemento-avellaneda.webp",
+  "width": 640,
+  "height": 479
+ },
+ {
+  "id": "construccion-y-montaje-planta-cemento-avellaneda-2",
+  "category": "area-de-montaje",
+  "title": "Construccion y Montaje Planta Cemento Avellaneda",
+  "src": "/obras/construccion-y-montaje-planta-cemento-avellaneda-2.webp",
+  "width": 640,
+  "height": 480
+ },
+ {
+  "id": "construccion-y-montaje-planta-de-agua",
+  "category": "area-de-montaje",
+  "title": "Construccion y Montaje Planta de Agua",
+  "src": "/obras/construccion-y-montaje-planta-de-agua.webp",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "construccion-y-montaje-puerto-dreyfuss-bahia-blanca-scaled",
+  "category": "area-de-montaje",
+  "title": "Construccion y Montaje Puerto Dreyfuss Bahia Blanca",
+  "src": "/obras/construccion-y-montaje-puerto-dreyfuss-bahia-blanca-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "construccion-y-montaje-puerto-dreyfuss-bahia-blanca-2",
+  "category": "area-de-montaje",
+  "title": "Construccion y Montaje Puerto Dreyfuss Bahia Blanca",
+  "src": "/obras/construccion-y-montaje-puerto-dreyfuss-bahia-blanca-2.webp",
+  "width": 640,
+  "height": 480
+ },
+ {
+  "id": "equipo-manifold-ypf-vaca-muerta",
+  "category": "area-de-montaje",
+  "title": "Equipo-Manifold YPF-Vaca Muerta",
+  "src": "/obras/equipo-manifold-ypf-vaca-muerta.webp",
+  "width": 1300,
+  "height": 732
+ },
+ {
+  "id": "imgingenieria-construccin-y-montaje-nuevo-puerto-agd",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/imgingenieria-construccin-y-montaje-nuevo-puerto-agd.webp",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-chimenea-de-humos-planta-arcerlor-mittal",
+  "category": "area-de-montaje",
+  "title": "Ingeniería y construcción chimenea de humos planta Arcerlor Mittal",
+  "src": "/obras/ingenieria-y-construccion-chimenea-de-humos-planta-arcerlor-mittal.webp",
+  "width": 1052,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-2",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-2.webp",
+  "width": 768,
+  "height": 1024
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-3",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-3.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-4",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-4.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-5",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-5.webp",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-6",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-6.webp",
+  "width": 1040,
+  "height": 780
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-7",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-7.webp",
+  "width": 1032,
+  "height": 581
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-8",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-8.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-nuevo-puerto-agd-9",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Nuevo Puerto AGD",
+  "src": "/obras/ingenieria-construccin-y-montaje-nuevo-puerto-agd-9.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-tanques-api-scaled",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construcción y Montaje Tanques API",
+  "src": "/obras/ingenieria-construccin-y-montaje-tanques-api-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacin-puerto-quequen",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Ampliación Puerto Quequen",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacin-puerto-quequen.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacin-puerto-quequen-2",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Ampliación Puerto Quequen",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacin-puerto-quequen-2.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacin-puerto-renova",
+  "category": "area-de-montaje",
+  "title": "Ingenieria construccion y montaje ampliacion Puerto Renov",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacin-puerto-renova.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-puerto-renova",
+  "category": "area-de-montaje",
+  "title": "Ingenieria construccion y montaje ampliacion Puerto Renov",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-puerto-renova.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-puerto-renova-2",
+  "category": "area-de-montaje",
+  "title": "Ingenieria construccion y montaje ampliacion Puerto Renov",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-puerto-renova-2.webp",
+  "width": 640,
+  "height": 480
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-puerto-renova-3",
+  "category": "area-de-montaje",
+  "title": "Ingenieria construccion y montaje ampliacion Puerto Renov",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-puerto-renova-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-puerto-renova-4",
+  "category": "area-de-montaje",
+  "title": "Ingenieria construccion y montaje ampliacion Puerto Renov",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-puerto-renova-4.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-puerto-renova-5",
+  "category": "area-de-montaje",
+  "title": "Ingenieria construccion y montaje ampliacion Puerto Renov",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-puerto-renova-5.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-rollo-siderca-1",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Nave de Rollo Siderca",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-rollo-siderca-1.webp",
+  "width": 1440,
+  "height": 1080
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-rollo-siderca",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Nave de Rollo Siderca",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-rollo-siderca.webp",
+  "width": 1013,
+  "height": 582
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-adecoagro",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Plta Adecoagro",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-adecoagro.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-esso-campana",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Plta. Esso Campana",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-esso-campana.webp",
+  "width": 1185,
+  "height": 889
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-esso-campana-2",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Plta. Esso Campana",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-esso-campana-2.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-tosquitas-cargill",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-tosquitas-cargill.webp",
+  "width": 958,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-tosquitas-cargill-2",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-tosquitas-cargill-2.webp",
+  "width": 958,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-tosquitas-cargill-3",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-tosquitas-cargill-3.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-puerto-dreyfuss-bahia-blanca",
+  "category": "area-de-montaje",
+  "title": "Ingenieria, Construccion y Montaje Puerto Dreyfuss Bahia Blanca",
+  "src": "/obras/ingenieria-construccion-y-montaje-puerto-dreyfuss-bahia-blanca.webp",
+  "width": 640,
+  "height": 480
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-2",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-2.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-3",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-3.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-4",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-4.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-5",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-5.webp",
+  "width": 720,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-6",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-6.webp",
+  "width": 720,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-7",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-7.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-y-montaje-equipos-planta-cofco-8",
+  "category": "area-de-montaje",
+  "title": "Ingenieria y Montaje Equipos Planta Cofco",
+  "src": "/obras/ingenieria-y-montaje-equipos-planta-cofco-8.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "construccion-tanques-de-metilato-planta-ebonix-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construcción tanques de Metilato Plana Ebonix",
+  "src": "/obras/construccion-tanques-de-metilato-planta-ebonix-1.webp",
+  "width": 1280,
+  "height": 640
+ },
+ {
+  "id": "construccion-y-pre-montaje-en-planta-del-primer-molino-de-molienda-fab",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construcción y pre montaje en planta del primer molino de molienda fabricado en el país",
+  "src": "/obras/construccion-y-pre-montaje-en-planta-del-primer-molino-de-molienda-fab.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "cargill-saci-ingeniera-fabricacin-y-montaje-planta-biodiesel-6",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Cargill saci. Ingeniería, Fabricación y Montaje Planta Biodiesel",
+  "src": "/obras/cargill-saci-ingeniera-fabricacin-y-montaje-planta-biodiesel-6.webp",
+  "width": 1052,
+  "height": 1600
+ },
+ {
+  "id": "cargill-saci-ingeniera-fabricacin-y-montaje-planta-biodiesel-9",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Cargill saci. Ingeniería, Fabricación y Montaje Planta Biodiesel",
+  "src": "/obras/cargill-saci-ingeniera-fabricacin-y-montaje-planta-biodiesel-9.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "construccionequipo-revanping-horno-redi-arcerlor-mittal-2-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion,Equipo Revanping Horno Redi Arcerlor Mittal",
+  "src": "/obras/construccionequipo-revanping-horno-redi-arcerlor-mittal-2-scaled.webp",
+  "width": 1300,
+  "height": 753
+ },
+ {
+  "id": "construccion-tk-inox-planta-cargill-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion TK INOX Planta Cargill",
+  "src": "/obras/construccion-tk-inox-planta-cargill-scaled.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "construccion-de-ductos-termoelectrica-ensenada-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion de Ductos Termoelectrica Ensenada",
+  "src": "/obras/construccion-de-ductos-termoelectrica-ensenada-scaled.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "construccion-de-ductos-termoelectrica-ensenada-2-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion de Ductos Termoelectrica Ensenada",
+  "src": "/obras/construccion-de-ductos-termoelectrica-ensenada-2-scaled.webp",
+  "width": 1300,
+  "height": 418
+ },
+ {
+  "id": "construccion-de-ductos-termoelectrica-ensenada-3-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion de Ductos Termoelectrica Ensenada",
+  "src": "/obras/construccion-de-ductos-termoelectrica-ensenada-3-scaled.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "construccion-de-ductos-termoelectrica-ensenada-4-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion de Ductos Termoelectrica Ensenada",
+  "src": "/obras/construccion-de-ductos-termoelectrica-ensenada-4-scaled.webp",
+  "width": 1300,
+  "height": 565
+ },
+ {
+  "id": "construccion-de-ductos-termoelectrica-ensenada-5-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Construccion de Ductos Termoelectrica Ensenada",
+  "src": "/obras/construccion-de-ductos-termoelectrica-ensenada-5-scaled.webp",
+  "width": 1213,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-2-tanques-hexano-planta-renova-timbu",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería construcción y montaje, tanques hexano planta Renova Timbúes",
+  "src": "/obras/ingenieria-construccion-y-montaje-2-tanques-hexano-planta-renova-timbu.webp",
+  "width": 1086,
+  "height": 753
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-3-tanques-hexano-planta-renova-timbu",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería construcción y montaje, tanques hexano planta Renova Timbúes",
+  "src": "/obras/ingenieria-construccion-y-montaje-3-tanques-hexano-planta-renova-timbu.webp",
+  "width": 1536,
+  "height": 1290
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-4-tanques-hexano-planta-renova-timbu",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería construcción y montaje, tanques hexano planta Renova Timbúes",
+  "src": "/obras/ingenieria-construccion-y-montaje-4-tanques-hexano-planta-renova-timbu.webp",
+  "width": 1536,
+  "height": 1238
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-5-tanques-hexano-planta-renova-timbu",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería construcción y montaje, tanques hexano planta Renova Timbúes",
+  "src": "/obras/ingenieria-construccion-y-montaje-5-tanques-hexano-planta-renova-timbu.webp",
+  "width": 1536,
+  "height": 1397
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-6-tanques-hexano-planta-renova-timbu",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería construcción y montaje, tanques hexano planta Renova Timbúes",
+  "src": "/obras/ingenieria-construccion-y-montaje-6-tanques-hexano-planta-renova-timbu.webp",
+  "width": 1300,
+  "height": 711
+ },
+ {
+  "id": "ingenieria-y-construccion-de-bastidor-vigas-de-apoyo-del-vibramold-col",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería y construcción de bastidor, vigas de apoyo del Vibramold colada continua Siderca",
+  "src": "/obras/ingenieria-y-construccion-de-bastidor-vigas-de-apoyo-del-vibramold-col.webp",
+  "width": 1280,
+  "height": 589
+ },
+ {
+  "id": "ingenieria-y-construccion-de-bastidor-vigas-de-apoyo-del-vibramold-col-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería y construcción de bastidor, vigas de apoyo del Vibramold colada continua Siderca",
+  "src": "/obras/ingenieria-y-construccion-de-bastidor-vigas-de-apoyo-del-vibramold-col-1.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-y-construccion-ductos-y-equipos-termoelectrica-ensenada-bar",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería y construcción ductos y equipos termoeléctrica Ensenada Barragán",
+  "src": "/obras/ingenieria-y-construccion-ductos-y-equipos-termoelectrica-ensenada-bar.webp",
+  "width": 1300,
+  "height": 761
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria, Construccion y Montaje Horno Laminación Laminados Industriales",
+  "src": "/obras/ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial.webp",
+  "width": 433,
+  "height": 577
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria, Construccion y Montaje Horno Laminación Laminados Industriales",
+  "src": "/obras/ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial-1.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria, Construccion y Montaje Horno Laminación Laminados Industriales",
+  "src": "/obras/ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial-2.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial-3",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria, Construccion y Montaje Horno Laminación Laminados Industriales",
+  "src": "/obras/ingenieria-construccion-y-montaje-horno-laminacin-laminados-industrial-3.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-adecoagro-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria_Construccion_y_Montaje_Plta_Adecoagro-1",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-adecoagro-1.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-meranol-dock-sud",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria Construccion y Montaje Plta Meranol Dock Sud",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-meranol-dock-sud.webp",
+  "width": 960,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-horno-de-palanquilla-acerlor-mitall-",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria, Construccion y montaje Horno de palanquilla Acerlor Mitall",
+  "src": "/obras/ingenieria-construccion-y-montaje-horno-de-palanquilla-acerlor-mitall-.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-planta-biodiesel-cargill-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria, construcción y montaje, Planta Biodiesel Cargill",
+  "src": "/obras/ingenieria-construccin-y-montaje-planta-biodiesel-cargill-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-campanas-de-recocido-siderar-ternium-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Campanas de Recocido. Siderar- Ternium",
+  "src": "/obras/ingenieria-y-construccion-campanas-de-recocido-siderar-ternium-scaled.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "ingenieria-y-construccion-ductos-pcr",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Ductos PCR",
+  "src": "/obras/ingenieria-y-construccion-ductos-pcr.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-ductos-del-calcinador-cemento-avellaneda-ola",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Ductos del Calcinador Cemento Avellaneda Olavarria",
+  "src": "/obras/ingenieria-y-construccion-ductos-del-calcinador-cemento-avellaneda-ola.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-ductos-del-calcinador-cemento-avellaneda-ola-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Ductos del Calcinador Cemento Avellaneda Olavarria",
+  "src": "/obras/ingenieria-y-construccion-ductos-del-calcinador-cemento-avellaneda-ola-1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-ductos-del-calcinador-plta-cemento-avellaned",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Ductos del Calcinador Cemento Avellaneda Olavarria",
+  "src": "/obras/ingenieria-y-construccion-ductos-del-calcinador-plta-cemento-avellaned.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-equipo-minera-don-nicolas",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria_y_Construccion_Equipo_Minera_Don_Nicolas",
+  "src": "/obras/ingenieria-y-construccion-equipo-minera-don-nicolas.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-y-construccion-equipo-minera-don-nicolas-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Equipo Minera Don Nicolas",
+  "src": "/obras/ingenieria-y-construccion-equipo-minera-don-nicolas-2.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-y-construccion-equipo-minera-don-nicolas-3",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Equipo Minera Don Nicolas",
+  "src": "/obras/ingenieria-y-construccion-equipo-minera-don-nicolas-3.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-y-construccion-equipo-minera-don-nicolas-4",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Equipo Minera Don Nicolas",
+  "src": "/obras/ingenieria-y-construccion-equipo-minera-don-nicolas-4.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-y-construccion-planta-ebonik",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Planta Ebonik",
+  "src": "/obras/ingenieria-y-construccion-planta-ebonik.webp",
+  "width": 640,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-y-construccion-planta-ebonik-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Planta Ebonik",
+  "src": "/obras/ingenieria-y-construccion-planta-ebonik-2.webp",
+  "width": 530,
+  "height": 690
+ },
+ {
+  "id": "ingenieria-y-construccion-silos-revestidos-umhw-siderar-ternium-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Silos Revestidos UMHW Siderar-Ternium",
+  "src": "/obras/ingenieria-y-construccion-silos-revestidos-umhw-siderar-ternium-1.webp",
+  "width": 497,
+  "height": 586
+ },
+ {
+  "id": "ingenieria-y-construccion-silos-revestidos-umhw-siderar-ternium-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Silos Revestidos UMHW Siderar-Ternium",
+  "src": "/obras/ingenieria-y-construccion-silos-revestidos-umhw-siderar-ternium-2.webp",
+  "width": 800,
+  "height": 600
+ },
+ {
+  "id": "ingenieria-y-construccion-tanque-api-plta-cargill",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Tanque API Plta Cargill",
+  "src": "/obras/ingenieria-y-construccion-tanque-api-plta-cargill.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-tanques-plta-renova",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion Tanques Plta Renova",
+  "src": "/obras/ingenieria-y-construccion-tanques-plta-renova.webp",
+  "width": 1032,
+  "height": 774
+ },
+ {
+  "id": "ingenieria-y-construccion-de-silos-plta-cemento-avellaneda-olavarria",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingenieria y Construccion de Silos Plta Cemento Avellaneda Olavarria",
+  "src": "/obras/ingenieria-y-construccion-de-silos-plta-cemento-avellaneda-olavarria.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "loma-negra-sa-fabricacin-de-ciclones-linea-de-molienda",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Loma Negra s.a. Fabricación de Ciclones linea de Molienda",
+  "src": "/obras/loma-negra-sa-fabricacin-de-ciclones-linea-de-molienda.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "loma-negra-sa-fabricacin-de-ciclones-linea-de-molienda-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Loma Negra s.a. Fabricación de Ciclones linea de Molienda",
+  "src": "/obras/loma-negra-sa-fabricacin-de-ciclones-linea-de-molienda-1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "minetti-sa-carcaza-ventilador-obra-malagueo-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Minetti s.a. Carcaza Ventilador Obra Malagueño",
+  "src": "/obras/minetti-sa-carcaza-ventilador-obra-malagueo-1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "nueva-planta-meranol-ingenieria-construccin-y-montaje-1-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Nueva Planta Meranol Ingenieria, construcción y montaje",
+  "src": "/obras/nueva-planta-meranol-ingenieria-construccin-y-montaje-1-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "nueva-planta-meranol-ingenieria-construccin-y-montaje-2-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Nueva Planta Meranol Ingenieria, construcción y montaje",
+  "src": "/obras/nueva-planta-meranol-ingenieria-construccin-y-montaje-2-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "nueva-planta-meranol-ingenieria-construccin-y-montaje-4-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Nueva Planta Meranol Ingenieria, construcción y montaje",
+  "src": "/obras/nueva-planta-meranol-ingenieria-construccin-y-montaje-4-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "nueva-planta-meranol-ingenieria-construccin-y-montaje-6-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Nueva Planta Meranol Ingenieria, construcción y montaje",
+  "src": "/obras/nueva-planta-meranol-ingenieria-construccin-y-montaje-6-scaled.webp",
+  "width": 1300,
+  "height": 732
+ },
+ {
+  "id": "planta-esso-campana-tks-cliente-tagsa-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Planta Esso Campana TKS (cliente Tagsa)",
+  "src": "/obras/planta-esso-campana-tks-cliente-tagsa-2.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "renova-nueva-planta-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Renova nueva planta",
+  "src": "/obras/renova-nueva-planta-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "siderar-saic-tolva-de-descarga",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Siderar saic. Tolva de descarga",
+  "src": "/obras/siderar-saic-tolva-de-descarga.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "siderar-saic-tolva-de-descarga-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Siderar saic. Tolva de descarga",
+  "src": "/obras/siderar-saic-tolva-de-descarga-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "tks-exano-plta-renova-1-1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "TKS Exano Plta Renova",
+  "src": "/obras/tks-exano-plta-renova-1-1.webp",
+  "width": 1300,
+  "height": 780
+ },
+ {
+  "id": "tks-exano-plta-renova-1-2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "TKS Exano Plta Renova",
+  "src": "/obras/tks-exano-plta-renova-1-2.webp",
+  "width": 1300,
+  "height": 780
+ },
+ {
+  "id": "tks-exano-plta-renova-1-3",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "TKS Exano Plta Renova",
+  "src": "/obras/tks-exano-plta-renova-1-3.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "tks-exano-plta-renova-1-4",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "TKS Exano Plta Renova",
+  "src": "/obras/tks-exano-plta-renova-1-4.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "tk-inox-lecitina-reducida-plta-cargill-scaled",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "TK Inox. Lecitina reducida Plta Cargill",
+  "src": "/obras/tk-inox-lecitina-reducida-plta-cargill-scaled.webp",
+  "width": 1536,
+  "height": 1389
+ },
+ {
+  "id": "labador-de-gases1",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Lavador de gases",
+  "src": "/obras/labador-de-gases1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "labador-de-gases2",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Lavador de gases",
+  "src": "/obras/labador-de-gases2.webp",
+  "width": 1040,
+  "height": 684
+ },
+ {
+  "id": "labador-de-gases3",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Labador de gases",
+  "src": "/obras/labador-de-gases3.webp",
+  "width": 768,
+  "height": 1024
+ },
+ {
+  "id": "mini-ingenieria-y-construccion-de-bastidor-vigas-de-apoyo-del-vibramol",
+  "category": "caldera-equipos-especiales-tanques-api",
+  "title": "Ingeniería y construcción de bastidor, vigas de apoyo del Vibramold colada continua 3 Siderca",
+  "src": "/obras/mini-ingenieria-y-construccion-de-bastidor-vigas-de-apoyo-del-vibramol.webp",
+  "width": 1300,
+  "height": 598
+ },
+ {
+  "id": "construccin-galerias-de-embarque-portuarias-scaled",
+  "category": "construcciones-metalmecnicas",
+  "title": "Construcción Galerias de Embarque Portuarias",
+  "src": "/obras/construccin-galerias-de-embarque-portuarias-scaled.webp",
+  "width": 1536,
+  "height": 1269
+ },
+ {
+  "id": "construccion-parrales-aesa-plta-la-plata",
+  "category": "construcciones-metalmecnicas",
+  "title": "Construccion Parrales AESA Plta La Plata",
+  "src": "/obras/construccion-parrales-aesa-plta-la-plata.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "construccion-y-montaje-barandas-parque-espaa-rosario",
+  "category": "construcciones-metalmecnicas",
+  "title": "Construccion y Montaje Barandas Parque España Rosario",
+  "src": "/obras/construccion-y-montaje-barandas-parque-espaa-rosario.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "diseo-desarrollo-de-ingenieria-construccion-y-montaje-de-500-ton-pipe-",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-desarrollo-de-ingenieria-construccion-y-montaje-de-500-ton-pipe-.webp",
+  "width": 1040,
+  "height": 780
+ },
+ {
+  "id": "diseo-ingenieria-construccion-y-montaje-descarga-de-camiones-agd-timbu",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-ingenieria-construccion-y-montaje-descarga-de-camiones-agd-timbu.webp",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "id": "diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-2.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-3",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-3.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-4",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-4.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-5",
+  "category": "construcciones-metalmecnicas",
+  "title": "Diseño ingeniería construcción y montaje descarga de camiones AGD Timbúes. 2500 ton",
+  "src": "/obras/diseo-ingenieria-construccion-y-montaje-nuevo-puerto-agd-2500ton-5.webp",
+  "width": 774,
+  "height": 1032
+ },
+ {
+  "id": "dragados-y-obras-portuarias-ingeniera-fabricacin-y-montaje-de-galeras-",
+  "category": "construcciones-metalmecnicas",
+  "title": "Dragados y Obras Portuarias. Ingeniería, Fabricación y Montaje de galerías de Embarque Plta Renova",
+  "src": "/obras/dragados-y-obras-portuarias-ingeniera-fabricacin-y-montaje-de-galeras-.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "dragados-y-obras-portuarias-ingeniera-fabricacin-y-montaje-de-galeras--1",
+  "category": "construcciones-metalmecnicas",
+  "title": "Dragados y Obras Portuarias. Ingeniería, Fabricación y Montaje de galerías de Embarque Plta Renova",
+  "src": "/obras/dragados-y-obras-portuarias-ingeniera-fabricacin-y-montaje-de-galeras--1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali",
+  "category": "construcciones-metalmecnicas",
+  "title": "Francisco Lavigne s.a. Ingeniería y Fabricación Puente peatonal Municipalidad de Tigre",
+  "src": "/obras/francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali-1",
+  "category": "construcciones-metalmecnicas",
+  "title": "Francisco Lavigne s.a. Ingeniería y Fabricación Puente peatonal Municipalidad de Tigre",
+  "src": "/obras/francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali-1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Francisco Lavigne s.a. Ingeniería y Fabricación Puente peatonal Municipalidad de Tigre",
+  "src": "/obras/francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali-3",
+  "category": "construcciones-metalmecnicas",
+  "title": "Francisco Lavigne s.a. Ingeniería y Fabricación Puente peatonal Municipalidad de Tigre",
+  "src": "/obras/francisco-lavigne-sa-ingeniera-y-fabricacin-puente-peatonal-municipali-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-puerto-renova-1000-ton",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingeniería construcción y montaje puerto renovar 1000 ton",
+  "src": "/obras/ingenieria-construccion-y-montaje-puerto-renova-1000-ton.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-puerto-renova-1000-ton-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingeniería construcción y montaje puerto renovar 1000 ton",
+  "src": "/obras/ingenieria-construccion-y-montaje-puerto-renova-1000-ton-2.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-y-construccion-plataformas-quebradas-planta-cemento-avellan",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingeniería y construcción plataformas quebradas. Planta cemento avellaneda Olavarría",
+  "src": "/obras/ingenieria-y-construccion-plataformas-quebradas-planta-cemento-avellan.webp",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-y-construccion-y-ensamble-vigas-portagruas-laminador-contin",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingeniería y construcción y ensamble vigas porta grúas laminador continuo Siderca Campana",
+  "src": "/obras/ingenieria-y-construccion-y-ensamble-vigas-portagruas-laminador-contin.webp",
+  "width": 1156,
+  "height": 534
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-plta-laboulaye-cargill",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria  Construccion y Montaje  Ampliacion Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-plta-laboulaye-cargill.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-plta-laboulaye-cargill-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria  Construccion y Montaje  Ampliacion Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-plta-laboulaye-cargill-2.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-plta-laboulaye-cargill-3",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria  Construccion y Montaje  Ampliacion Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-plta-laboulaye-cargill-3.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-facu-siderca-campana",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nave Facu Siderca Campana",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-facu-siderca-campana.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-algodon-vicentin",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nave de Algodon Vicentin",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-algodon-vicentin.webp",
+  "width": 1280,
+  "height": 310
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-algodon-vicentin-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nave de Algodon Vicentin",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-algodon-vicentin-2.webp",
+  "width": 1272,
+  "height": 296
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-rollos-arcelor-mitall",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nave de Rollos Arcelor Mitall",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-rollos-arcelor-mitall.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-rollos-arcelor-mitall-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nave de Rollos Arcelor Mitall",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-rollos-arcelor-mitall-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nave-de-rollos-arcelor-mitall-3",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nave de Rollos Arcelor Mitall",
+  "src": "/obras/ingenieria-construccion-y-montaje-nave-de-rollos-arcelor-mitall-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nuevo Puerto Del Guazu",
+  "src": "/obras/ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nuevo Puerto Del Guazu",
+  "src": "/obras/ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-3",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nuevo Puerto Del Guazu",
+  "src": "/obras/ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-4",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nuevo Puerto Del Guazu",
+  "src": "/obras/ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-4.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-5",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria Construccion y Montaje Nuevo Puerto Del Guazu",
+  "src": "/obras/ingenieria-construccion-y-montaje-nuevo-puerto-del-guazu-5.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-ampliacion-plta-tosquitas-cargill",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria  Construccion y Montaje  Ampliacion Plta Tosquitas Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-ampliacion-plta-tosquitas-cargill.webp",
+  "width": 1280,
+  "height": 958
+ },
+ {
+  "id": "ingenieria-y-construccin-viga-armada-portagrua-plta-siderca",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construcción Viga Armada Portagrua Plta Siderca",
+  "src": "/obras/ingenieria-y-construccin-viga-armada-portagrua-plta-siderca.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccin-viga-armada-portagrua-plta-siderca-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construcción Viga Armada Portagrua Plta Siderca",
+  "src": "/obras/ingenieria-y-construccin-viga-armada-portagrua-plta-siderca-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-cabezal-cintas-transportadoras-siderar-terni",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Cabezal Cintas Transportadoras Siderar-Ternium",
+  "src": "/obras/ingenieria-y-construccion-cabezal-cintas-transportadoras-siderar-terni.webp",
+  "width": 1536,
+  "height": 1450
+ },
+ {
+  "id": "ingenieria-y-construccion-cintas-transportadoras-plta-siderar-ternium-",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Cintas Transportadoras Plta Siderar-Ternium",
+  "src": "/obras/ingenieria-y-construccion-cintas-transportadoras-plta-siderar-ternium-.webp",
+  "width": 1536,
+  "height": 1048
+ },
+ {
+  "id": "ingenieria-y-construccion-cintas-transportadoras-plta-siderar-ternium--1",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Cintas Transportadoras Plta Siderar-Ternium",
+  "src": "/obras/ingenieria-y-construccion-cintas-transportadoras-plta-siderar-ternium--1.webp",
+  "width": 1536,
+  "height": 1048
+ },
+ {
+  "id": "ingenieria-y-construccion-cintas-transportadoras-plta-siderar-ternium--2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Cintas Transportadoras Plta Siderar-Ternium",
+  "src": "/obras/ingenieria-y-construccion-cintas-transportadoras-plta-siderar-ternium--2.webp",
+  "width": 1536,
+  "height": 1048
+ },
+ {
+  "id": "ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-scaled",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Naves Obra Cerro Negro M3 Santa Cruz",
+  "src": "/obras/ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-2-scale",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Naves Obra Cerro Negro M3 Santa Cruz",
+  "src": "/obras/ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-2-scale.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-3-scale",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Naves Obra Cerro Negro M3 Santa Cruz",
+  "src": "/obras/ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-3-scale.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-4-scale",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Naves Obra Cerro Negro M3 Santa Cruz",
+  "src": "/obras/ingenieria-y-construccion-naves-obra-cerro-negro-m3-santa-cruz-4-scale.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-y-construccion-plta-tecnomoageira-brazil",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion Plta Tecnomoageira Brazil",
+  "src": "/obras/ingenieria-y-construccion-plta-tecnomoageira-brazil.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-nave-barrick-gold-san-juan-1-scaled",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion nave Barrick Gold San Juan",
+  "src": "/obras/ingenieria-y-construccion-nave-barrick-gold-san-juan-1-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-y-construccion-nave-barrick-gold-san-juan-2-scaled",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Construccion nave Barrick Gold San Juan",
+  "src": "/obras/ingenieria-y-construccion-nave-barrick-gold-san-juan-2-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-y-cosntruccin-planta-potabilizadora-pcia-de-chaco",
+  "category": "construcciones-metalmecnicas",
+  "title": "Ingenieria y Cosntrucción Planta Potabilizadora Pcia de Chaco",
+  "src": "/obras/ingenieria-y-cosntruccin-planta-potabilizadora-pcia-de-chaco.webp",
+  "width": 1280,
+  "height": 719
+ },
+ {
+  "id": "nave-campana-siderca",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nave Campana Siderca",
+  "src": "/obras/nave-campana-siderca.webp",
+  "width": 1156,
+  "height": 534
+ },
+ {
+  "id": "nave-campana-siderca-1",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nave Campana Siderca",
+  "src": "/obras/nave-campana-siderca-1.webp",
+  "width": 1280,
+  "height": 589
+ },
+ {
+  "id": "nave-campana-siderca-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nave Campana Siderca",
+  "src": "/obras/nave-campana-siderca-2.webp",
+  "width": 1156,
+  "height": 534
+ },
+ {
+  "id": "nave-de-facu-siderca-sa",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nave Facu Siderca S.A.",
+  "src": "/obras/nave-de-facu-siderca-sa.webp",
+  "width": 780,
+  "height": 1040
+ },
+ {
+  "id": "nave-de-facu-siderca-sa-1",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nave Facu Siderca S.A.",
+  "src": "/obras/nave-de-facu-siderca-sa-1.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "nave-de-facu-siderca-sa-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nave Facu Siderca S.A.",
+  "src": "/obras/nave-de-facu-siderca-sa-2.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "nidera-sa-ingenieria-fabricacion-y-montaje-de-celda-para-harina-2",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nidera S.A. Ingenieria, fabricacion y montaje de Celda para Harina",
+  "src": "/obras/nidera-sa-ingenieria-fabricacion-y-montaje-de-celda-para-harina-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "nidera-sa-ingenieria-fabricacion-y-montaje-de-celda-para-harina-3",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nidera S.A. Ingenieria, fabricacion y montaje de Celda para Harina",
+  "src": "/obras/nidera-sa-ingenieria-fabricacion-y-montaje-de-celda-para-harina-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "nidera-sa-ingenieria-fabricacion-y-montaje-de-celda-para-harina-5",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nidera S.A. Ingenieria, fabricacion y montaje de Celda para Harina",
+  "src": "/obras/nidera-sa-ingenieria-fabricacion-y-montaje-de-celda-para-harina-5.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "rediseo-de-ingenieria-construccin-y-montaje-cubierta-de-edificio-recep",
+  "category": "construcciones-metalmecnicas",
+  "title": "Rediseño de ingeniería, construcción y montaje cubierta de edificio recepción de camiones AGD",
+  "src": "/obras/rediseo-de-ingenieria-construccin-y-montaje-cubierta-de-edificio-recep.webp",
+  "width": 1156,
+  "height": 534
+ },
+ {
+  "id": "rediseo-de-ingenieria-construccin-y-montaje-cubierta-de-edificio-recep-1",
+  "category": "construcciones-metalmecnicas",
+  "title": "Rediseño de ingeniería, construcción y montaje cubierta de edificio recepción de camiones AGD",
+  "src": "/obras/rediseo-de-ingenieria-construccin-y-montaje-cubierta-de-edificio-recep-1.webp",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "id": "trabajos-de-nuestros-soldadores-en-campo-scaled",
+  "category": "construcciones-metalmecnicas",
+  "title": "Trabajos de nuestros soldadores en campo",
+  "src": "/obras/trabajos-de-nuestros-soldadores-en-campo-scaled.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "video-nuevo-puerto-de-agdentimbes",
+  "category": "construcciones-metalmecnicas",
+  "title": "Nuevo puerto de AGD en Timbúes",
+  "src": "/obras/video-nuevo-puerto-de-agdentimbes.webp",
+  "width": 1300,
+  "height": 715
+ },
+ {
+  "id": "chimenea-planta-cargill",
+  "category": "petrleo-gas-minera",
+  "title": "Chimenea planta Cargill",
+  "src": "/obras/chimenea-planta-cargill.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "construccion-y-montaje-planta-meranol-dock-sud-1-2-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Construcción y montaje planta Meranol dock sud",
+  "src": "/obras/construccion-y-montaje-planta-meranol-dock-sud-1-2-scaled.webp",
+  "width": 1300,
+  "height": 732
+ },
+ {
+  "id": "cargill-saci-ingeniera-fabricacin-y-montaje-planta-biodiesel",
+  "category": "petrleo-gas-minera",
+  "title": "Cargill saci. Ingeniería, Fabricación y Montaje Planta Biodiesel",
+  "src": "/obras/cargill-saci-ingeniera-fabricacin-y-montaje-planta-biodiesel.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "celdas-columnares-minera-alumbrera-plta-catamarca-3",
+  "category": "petrleo-gas-minera",
+  "title": "Celdas columnares Minera Alumbrera ( Plta Catamarca)",
+  "src": "/obras/celdas-columnares-minera-alumbrera-plta-catamarca-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "construccionequipo-cono-redi-acerlor-mitall-3-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Construccion,Equipo Cono Redi Acerlor Mitall",
+  "src": "/obras/construccionequipo-cono-redi-acerlor-mitall-3-scaled.webp",
+  "width": 1536,
+  "height": 1103
+ },
+ {
+  "id": "desmet-ballestra-group-ingeniera-y-fabricacin-tanques-obra-geza6000-1",
+  "category": "petrleo-gas-minera",
+  "title": "Desmet Ballestra Group. Ingeniería y Fabricación Tanques Obra",
+  "src": "/obras/desmet-ballestra-group-ingeniera-y-fabricacin-tanques-obra-geza6000-1.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "equipo-a-presion-plta-pcr-comodoro-rivadavia",
+  "category": "petrleo-gas-minera",
+  "title": "Equipo a Presion Plta PCR Comodoro Rivadavia",
+  "src": "/obras/equipo-a-presion-plta-pcr-comodoro-rivadavia.webp",
+  "width": 1040,
+  "height": 780
+ },
+ {
+  "id": "ingenieria-y-construccion-700-ton-ductos-codos-4200-mm-diametro-transi",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción 700 ton ductos codos 4200 mm diámetro transiciones, juntas aspiración lf rex.Siderca",
+  "src": "/obras/ingenieria-y-construccion-700-ton-ductos-codos-4200-mm-diametro-transi.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "ingenieria-y-construccion-horno-revamping-siderca-campana-3",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción horno revamping Siderca Campana",
+  "src": "/obras/ingenieria-y-construccion-horno-revamping-siderca-campana-3.webp",
+  "width": 1032,
+  "height": 774
+ },
+ {
+  "id": "ingenieria-y-construccion-horno-revamping-siderca-campana-4",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción horno revamping Siderca Campana",
+  "src": "/obras/ingenieria-y-construccion-horno-revamping-siderca-campana-4.webp",
+  "width": 1032,
+  "height": 774
+ },
+ {
+  "id": "ingenieria-y-construccion-horno-revamping-siderca-campana-5",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción horno revamping Siderca Campana",
+  "src": "/obras/ingenieria-y-construccion-horno-revamping-siderca-campana-5.webp",
+  "width": 1032,
+  "height": 774
+ },
+ {
+  "id": "ingenieria-y-construccion-horno-revamping-siderca-campana-8",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción horno revamping Siderca Campana",
+  "src": "/obras/ingenieria-y-construccion-horno-revamping-siderca-campana-8.webp",
+  "width": 581,
+  "height": 1032
+ },
+ {
+  "id": "ingenieria-y-construccion-horno-revamping-siderca-campana-9",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción horno revamping Siderca Campana",
+  "src": "/obras/ingenieria-y-construccion-horno-revamping-siderca-campana-9.webp",
+  "width": 1032,
+  "height": 774
+ },
+ {
+  "id": "ingenieria-y-construccion-planta-potabilizadora-cliente-aguas-procesos",
+  "category": "petrleo-gas-minera",
+  "title": "Ingeniería y construcción planta potabilizadora cliente aguas & procesos",
+  "src": "/obras/ingenieria-y-construccion-planta-potabilizadora-cliente-aguas-procesos.webp",
+  "width": 1536,
+  "height": 1152
+ },
+ {
+  "id": "ingenieria-construccion-y-montaje-plta-biodiesel-cargill",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria Construccion Y Montaje Plta Biodiesel Cargill",
+  "src": "/obras/ingenieria-construccion-y-montaje-plta-biodiesel-cargill.webp",
+  "width": 1024,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-cosntruccion-y-montaje-planta-meranol-dock-sud",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria Cosntruccion Y Montaje Planta Meranol Dock Sud",
+  "src": "/obras/ingenieria-cosntruccion-y-montaje-planta-meranol-dock-sud.webp",
+  "width": 1280,
+  "height": 768
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-horno-laminados-industriales-1-3-scal",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria, construcción y montaje Horno laminados industriales",
+  "src": "/obras/ingenieria-construccin-y-montaje-horno-laminados-industriales-1-3-scal.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-construccin-y-montaje-horno-laminados-industriales-1-4-scal",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria, construcción y montaje Horno laminados industriales",
+  "src": "/obras/ingenieria-construccin-y-montaje-horno-laminados-industriales-1-4-scal.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-y-construccion-bunker-techint-vaca-muerta",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Bunker Techint Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-bunker-techint-vaca-muerta.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-y-construccion-bunker-techint-vaca-muerta-2",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Bunker Techint Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-bunker-techint-vaca-muerta-2.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-y-construccion-bunker-techint-vaca-muerta-3",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Bunker Techint Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-bunker-techint-vaca-muerta-3.webp",
+  "width": 1280,
+  "height": 720
+ },
+ {
+  "id": "ingenieria-y-construccion-bunker-techint-vaca-muerta-4",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Bunker Techint Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-bunker-techint-vaca-muerta-4.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "ingenieria-y-construccion-ductos-inox-plta-cargill-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Ductos Inox Plta Cargill",
+  "src": "/obras/ingenieria-y-construccion-ductos-inox-plta-cargill-scaled.webp",
+  "width": 1300,
+  "height": 777
+ },
+ {
+  "id": "ingenieria-y-construccion-equipos-polysius-argentina-pcr",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Equipos Polysius Argentina - PCR",
+  "src": "/obras/ingenieria-y-construccion-equipos-polysius-argentina-pcr.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-equipos-a-presion-polysius-argentina",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Equipos a Presion Polysius Argentina",
+  "src": "/obras/ingenieria-y-construccion-equipos-a-presion-polysius-argentina.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "ingenieria-y-construccion-htm-aesa",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion HTM AESA",
+  "src": "/obras/ingenieria-y-construccion-htm-aesa.webp",
+  "width": 720,
+  "height": 1280
+ },
+ {
+  "id": "ingenieria-y-construccion-skids-para-gas",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Skids para Gas",
+  "src": "/obras/ingenieria-y-construccion-skids-para-gas.webp",
+  "width": 1200,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-tanques-plta-vasa-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Tanques Plta Vasa",
+  "src": "/obras/ingenieria-y-construccion-tanques-plta-vasa-scaled.webp",
+  "width": 1300,
+  "height": 570
+ },
+ {
+  "id": "ingenieria-y-construccion-torres-tgs-bahia-blanca-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Torres TGS Bahia Blanca",
+  "src": "/obras/ingenieria-y-construccion-torres-tgs-bahia-blanca-scaled.webp",
+  "width": 1300,
+  "height": 617
+ },
+ {
+  "id": "ingenieria-y-construccion-torres-de-iluminacion-techint-vaca-muerta",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Torres de Iluminacion Techint Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-torres-de-iluminacion-techint-vaca-muerta.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "ingenieria-y-construccion-torres-de-iluminacion-ypf-vaca-muerta-2",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Torres de Iluminacion YPF Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-torres-de-iluminacion-ypf-vaca-muerta-2.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "ingenieria-y-construccion-torres-de-iluminacion-ypf-vaca-muerta-3",
+  "category": "petrleo-gas-minera",
+  "title": "Ingenieria y Construccion Torres de Iluminacion YPF Vaca Muerta",
+  "src": "/obras/ingenieria-y-construccion-torres-de-iluminacion-ypf-vaca-muerta-3.webp",
+  "width": 1200,
+  "height": 1600
+ },
+ {
+  "id": "modificacin-y-construccion-vagones-minera-alumbrera",
+  "category": "petrleo-gas-minera",
+  "title": "Modificación y Construccion Vagones Minera Alumbrera",
+  "src": "/obras/modificacin-y-construccion-vagones-minera-alumbrera.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "modificacin-y-construccion-vagones-minera-alumbrera-2",
+  "category": "petrleo-gas-minera",
+  "title": "Modificación y Construccion Vagones Minera Alumbrera",
+  "src": "/obras/modificacin-y-construccion-vagones-minera-alumbrera-2.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "modificacin-y-construccion-vagones-minera-alumbrera-3",
+  "category": "petrleo-gas-minera",
+  "title": "Modificación y Construccion Vagones Minera Alumbrera",
+  "src": "/obras/modificacin-y-construccion-vagones-minera-alumbrera-3.webp",
+  "width": 1216,
+  "height": 800
+ },
+ {
+  "id": "tanques-exano-planta-cargill",
+  "category": "petrleo-gas-minera",
+  "title": "TANQUES_EXANO_PLANTA_CARGILL",
+  "src": "/obras/tanques-exano-planta-cargill.webp",
+  "width": 1040,
+  "height": 780
+ },
+ {
+  "id": "tanques-exano-planta-cargill-2",
+  "category": "petrleo-gas-minera",
+  "title": "Tanques Exano planta Cargill",
+  "src": "/obras/tanques-exano-planta-cargill-2.webp",
+  "width": 1040,
+  "height": 780
+ },
+ {
+  "id": "tanques-exano-planta-cargill-3-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Tanques Exano planta Cargill",
+  "src": "/obras/tanques-exano-planta-cargill-3-scaled.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "tanques-exano-planta-cargill-4",
+  "category": "petrleo-gas-minera",
+  "title": "Tanques Exano planta Cargill",
+  "src": "/obras/tanques-exano-planta-cargill-4.webp",
+  "width": 1040,
+  "height": 780
+ },
+ {
+  "id": "tanques-planta-vasa-2-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Tanque planta Vasa",
+  "src": "/obras/tanques-planta-vasa-2-scaled.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "tanques-planta-vasa-3-scaled",
+  "category": "petrleo-gas-minera",
+  "title": "Tanque planta Vasa",
+  "src": "/obras/tanques-planta-vasa-3-scaled.webp",
+  "width": 1300,
+  "height": 731
+ },
+ {
+  "id": "tanques-tkelp-y-tkc-adecoagro-1",
+  "category": "petrleo-gas-minera",
+  "title": "Tanques TKELP y TKC Adecoagro",
+  "src": "/obras/tanques-tkelp-y-tkc-adecoagro-1.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "tanques-tkelp-y-tkc-adecoagro-2",
+  "category": "petrleo-gas-minera",
+  "title": "Tanques TKELP y TKC Adecoagro",
+  "src": "/obras/tanques-tkelp-y-tkc-adecoagro-2.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "tanques-tkelp-y-tkc-adecoagro-3",
+  "category": "petrleo-gas-minera",
+  "title": "Tanques TKELP y TKC Adecoagro",
+  "src": "/obras/tanques-tkelp-y-tkc-adecoagro-3.webp",
+  "width": 1280,
+  "height": 960
+ },
+ {
+  "id": "chimenea-inoxidable-planta-cargill",
+  "category": "petrleo-gas-minera",
+  "title": "chimenea Inoxidable Planta Cargill",
+  "src": "/obras/chimenea-inoxidable-planta-cargill.webp",
+  "width": 1216,
+  "height": 800
+ }
+]
