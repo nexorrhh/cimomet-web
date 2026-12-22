@@ -17,7 +17,7 @@ export default function ObrasPage() {
     <>
       <PageHero
         title="Obras realizadas"
-        eyebrow="Portfolio"
+        eyebrow="Obras"
         intro="Puertos, plantas industriales, minería y energía."
         crumbs={[{ label: "Obras" }]}
         photoId={sitePhotos.aerial}

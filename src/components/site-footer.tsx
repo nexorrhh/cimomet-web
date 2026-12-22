@@ -7,7 +7,7 @@ import { WhatsAppLink } from "./whatsapp-link";
 export function SiteFooter() {
   const { contact } = site;
   return (
-    <footer className="bg-ink text-white/75">
+    <footer data-site-footer className="bg-ink text-white/75">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-5">
           <Logo className="h-7" />
@@ -15,7 +15,7 @@ export function SiteFooter() {
         </div>
 
         <nav aria-labelledby="footer-sitio">
-          <h2 id="footer-sitio" className="mb-4 text-xs font-bold uppercase tracking-widest text-white">
+          <h2 id="footer-sitio" className="mb-4 text-xs font-semibold uppercase tracking-widest text-white">
             Sitio
           </h2>
           <ul className="space-y-2.5 text-sm">
@@ -30,7 +30,7 @@ export function SiteFooter() {
         </nav>
 
         <nav aria-labelledby="footer-servicios">
-          <h2 id="footer-servicios" className="mb-4 text-xs font-bold uppercase tracking-widest text-white">
+          <h2 id="footer-servicios" className="mb-4 text-xs font-semibold uppercase tracking-widest text-white">
             Capacidades
           </h2>
           <ul className="space-y-2.5 text-sm">
@@ -45,7 +45,7 @@ export function SiteFooter() {
         </nav>
 
         <div>
-          <h2 className="mb-4 text-xs font-bold uppercase tracking-widest text-white">Contacto</h2>
+          <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-white">Contacto</h2>
           <address className="space-y-2.5 text-sm not-italic">
             <WhatsAppLink className="flex items-center gap-2 hover:text-white" iconClassName="h-4 w-4 text-[#25D366]">
               <span>WhatsApp {contact.whatsapp.label}</span>

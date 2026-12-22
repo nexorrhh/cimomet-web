@@ -18,8 +18,9 @@ export default function ServiciosPage() {
   return (
     <>
       <PageHero
-        title="De la ingeniería al montaje final."
-        eyebrow="Servicios"
+        title="Servicios"
+        eyebrow="Capacidades"
+        intro="Ingeniería, fabricación y montaje de estructuras metálicas, calderería y equipos especiales."
         crumbs={[{ label: "Servicios" }]}
         photoId={sitePhotos.lift}
       />
@@ -39,8 +40,8 @@ export default function ServiciosPage() {
                   imgClassName="transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="flex flex-col justify-center p-6 md:p-10">
-                  <span className="text-sm font-bold text-brand">{s.number}</span>
-                  <h2 className="mt-2 text-2xl font-bold md:text-3xl">
+                  <span className="text-sm font-semibold text-brand">{s.number}</span>
+                  <h2 className="mt-2 text-2xl font-semibold md:text-3xl">
                     {s.title}
                     {!s.verified ? <Pending note={s.note} /> : null}
                   </h2>

@@ -284,18 +284,6 @@ body {
   }
 }
 
-/* Carrusel alineado con el contenedor max-w-7xl (80rem) pero que sangra al borde derecho */
-.strip-pad {
-  --strip-gutter: max(1rem, calc((100vw - 80rem) / 2 + 1.5rem));
-  padding-inline: var(--strip-gutter);
-  scroll-padding-inline: var(--strip-gutter);
-}
-@media (min-width: 640px) {
-  .strip-pad {
-    --strip-gutter: max(1.5rem, calc((100vw - 80rem) / 2 + 1.5rem));
-  }
-}
-
 /* Carrusel horizontal sin barra visible */
 .no-scrollbar {
   scrollbar-width: none;
@@ -372,4 +360,40 @@ dialog::backdrop {
   padding-left: 1.25rem;
   font-weight: 600;
   color: var(--color-ink);
+}
+
+/* ---------------------------------------------------------------------------
+ * Portada en "diapositivas". SlideNav agrega html.slides solo en la portada,
+ * en escritorio con mouse y sin "reducir movimiento"; el paso entre secciones
+ * lo anima SlideNav (desplazamiento suave de ~1 s). En celulares no cambia nada.
+ * ------------------------------------------------------------------------- */
+html.slides {
+  scroll-behavior: auto; /* la animación la controla SlideNav */
+}
+html.slides main [data-slide]:not([data-slide="hero"]) {
+  min-height: calc(100svh - 6.25rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+html.slides main [data-slide]:not([data-slide="hero"]) > * {
+  width: 100%;
+}
+/* La sección que se va se desvanece mientras sube (fundido entre diapositivas). */
+@supports (animation-timeline: view()) {
+  html.slides main [data-slide] {
+    animation: slide-leave linear both;
+    animation-timeline: view();
+    animation-range: exit 5% exit 85%;
+  }
+}
+@keyframes slide-leave {
+  to {
+    opacity: 0.25;
+  }
+}
+@media (min-width: 1024px) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .slide-nav {
+    display: flex;
+  }
 }

@@ -42,7 +42,7 @@ export default async function ConocimientoPage() {
           </>
         ) : (
           <div className="border border-dashed border-line p-16 text-center">
-            <p className="text-2xl font-bold">Próximamente.</p>
+            <p className="text-2xl font-semibold">Próximamente.</p>
             <p className="mt-2 text-muted">Estamos preparando las primeras publicaciones.</p>
           </div>
         )}

@@ -40,7 +40,7 @@ export default async function ServicioPage(props: PageProps<"/servicios/[slug]">
       />
 
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-20 lg:py-28">
-        <h2 className="reveal text-3xl font-extrabold tracking-tight text-balance md:text-4xl">
+        <h2 className="reveal text-3xl font-medium tracking-[-0.02em] text-balance md:text-4xl">
           {s.title}
           {!s.verified ? <Pending note={s.note} /> : null}
         </h2>
@@ -67,7 +67,7 @@ export default async function ServicioPage(props: PageProps<"/servicios/[slug]">
         <section aria-labelledby="relacionadas" className="bg-surface">
           <div className="mx-auto max-w-7xl px-4 py-24 sm:px-6">
             <div className="flex flex-wrap items-end justify-between gap-6">
-              <h2 id="relacionadas" className="reveal text-3xl font-extrabold tracking-tight">
+              <h2 id="relacionadas" className="reveal text-3xl font-medium tracking-[-0.02em]">
                 Obras relacionadas
               </h2>
               <Link

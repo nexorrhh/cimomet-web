@@ -25,11 +25,11 @@ export async function CertificationCard({ cert }: { cert: Certification }) {
         />
       ) : null}
       <div>
-        <p className="inline-flex items-center gap-2 bg-emerald-50 px-2.5 py-1 text-xs font-bold uppercase tracking-widest text-emerald-800">
+        <p className="inline-flex items-center gap-2 bg-emerald-50 px-2.5 py-1 text-xs font-semibold uppercase tracking-widest text-emerald-800">
           <span aria-hidden="true" className="h-2 w-2 rounded-full bg-emerald-600" />
           Vigente hasta el {fmt(cert.expiresAt)}
         </p>
-        <h3 className="mt-4 text-2xl font-extrabold">Certificado {cert.standard}</h3>
+        <h3 className="mt-4 text-2xl font-semibold">Certificado {cert.standard}</h3>
         <dl className="mt-6 grid gap-x-10 gap-y-4 text-sm sm:grid-cols-2">
           <div className="sm:col-span-2">
             <dt className="font-semibold uppercase tracking-wide text-muted">Alcance</dt>

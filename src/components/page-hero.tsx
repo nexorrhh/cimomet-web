@@ -62,11 +62,14 @@ export function PageHero({
         </nav>
         <div className="hero-intro max-w-3xl">
           {eyebrow ? (
-            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-steel">{eyebrow}</p>
+            <p className="mb-5 flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-steel">
+              <span aria-hidden="true" className="h-px w-10 bg-brand" />
+              {eyebrow}
+            </p>
           ) : (
-            <div className="mb-5 h-1 w-12 bg-brand" aria-hidden="true" />
+            <div className="mb-6 h-px w-12 bg-brand" aria-hidden="true" />
           )}
-          <h1 className="text-4xl font-extrabold tracking-tight text-balance md:text-6xl">{title}</h1>
+          <h1 className="text-4xl leading-[1.08] font-medium tracking-[-0.025em] text-balance md:text-6xl">{title}</h1>
           {intro ? <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/80">{intro}</p> : null}
         </div>
       </div>

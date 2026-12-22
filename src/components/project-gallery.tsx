@@ -261,12 +261,12 @@ export function ProjectGallery({
                         </span>
                       ) : null}
                     </span>
-                    <span className="mt-4 block text-xs font-bold uppercase tracking-widest text-brand">
+                    <span className="mt-4 block text-xs font-semibold uppercase tracking-widest text-brand">
                       {p.categories
                         .map((c) => categories.find((x) => x.slug === c)?.label)
                         .join(" · ")}
                     </span>
-                    <span className="mt-1 block text-lg leading-snug font-bold group-hover:underline group-hover:decoration-brand group-hover:underline-offset-4">
+                    <span className="mt-1 block text-lg leading-snug font-semibold group-hover:underline group-hover:decoration-brand group-hover:underline-offset-4">
                       {p.title}
                     </span>
                   </button>
@@ -304,7 +304,7 @@ export function ProjectGallery({
           <div className="flex h-full flex-col">
             <div className="flex items-start justify-between gap-4 p-4 sm:p-6">
               <div>
-                <h2 id="visor-titulo" className="text-lg font-bold sm:text-xl">
+                <h2 id="visor-titulo" className="text-lg font-semibold sm:text-xl">
                   {open.project.title}
                 </h2>
                 <p className="text-sm text-white/70" aria-live="polite">

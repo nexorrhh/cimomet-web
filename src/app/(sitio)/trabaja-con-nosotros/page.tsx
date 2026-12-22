@@ -13,52 +13,62 @@ export const metadata: Metadata = {
 };
 
 const steps = [
-  { t: "Enviá tu CV", d: "Indicá el puesto o área de interés." },
+  { t: "Cargá tu CV", d: "Completá el formulario con tus datos, el área de interés y tu currículum." },
   { t: "Lo revisamos", d: "Lo evalúa el área responsable." },
   { t: "Te contactamos", d: "Si hay una búsqueda acorde a tu perfil." },
 ];
 
 /**
- * Formulario laboral separado del comercial (CLAUDE.md §5).
- * Provisorio: envío por correo. Pendiente: formulario con almacenamiento
- * privado de CV, aviso de privacidad aprobado (Ley 25.326) y plazo de retención.
+ * Postulaciones separadas del contacto comercial (CLAUDE.md §5).
+ * Se usa el formulario de Google de RR.HH. (enlace externo): el sitio no recibe
+ * ni guarda CV. Pendiente: aviso de privacidad aprobado (Ley 25.326) y plazo de retención.
  */
 export default function TrabajaPage() {
   const mailto = `mailto:${careers.email}?subject=${encodeURIComponent("Postulación laboral")}`;
   return (
     <>
       <PageHero
-        title="Construí con nosotros."
-        eyebrow="Trabajá con nosotros"
-        intro="Oficio, ingeniería y obra. Cuarta generación en Rosario."
+        title="Trabajá con nosotros"
+        eyebrow="Empleo"
+        intro="Ingeniería, taller y obra en Rosario."
         crumbs={[{ label: "Trabajá con nosotros" }]}
         photoId={sitePhotos.welder}
       />
 
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:py-32">
         <div className="reveal">
-          <h2 className="text-3xl font-extrabold tracking-tight md:text-4xl">Cómo postularte</h2>
+          <h2 className="text-3xl font-medium tracking-[-0.02em] md:text-4xl">Cómo postularte</h2>
           <ol className="mt-10 space-y-8">
             {steps.map((s, i) => (
               <li key={s.t} className="flex gap-6">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center bg-ink text-lg font-extrabold text-white">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center bg-ink text-lg font-semibold text-white">
                   {i + 1}
                 </span>
                 <div>
-                  <p className="text-xl font-bold">{s.t}</p>
+                  <p className="text-xl font-semibold">{s.t}</p>
                   <p className="mt-1 text-muted">{s.d}</p>
                 </div>
               </li>
             ))}
           </ol>
           <a
-            href={mailto}
+            href={careers.formUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-12 inline-flex h-13 items-center gap-2 bg-brand px-7 font-semibold text-white transition-colors hover:bg-brand-strong"
           >
-            Enviar mi CV <span aria-hidden="true">↗</span>
+            {careers.formLabel} <span aria-hidden="true">↗</span>
+            <span className="sr-only">(formulario de Google, se abre en una pestaña nueva)</span>
           </a>
-          <Pending note="Definir casilla o sistema de RR.HH., aviso de privacidad y retención de CV." />
+          <Pending note="Aviso de privacidad aprobado y plazo de retención de CV. Confirmar que el formulario acepta postulantes sin cuenta de Cimomet." />
           <p className="mt-6 max-w-md text-sm text-muted">
+            El formulario se abre en Google Forms. Si no podés acceder, enviá tu CV a{" "}
+            <a href={mailto} className="font-semibold text-ink underline underline-offset-4">
+              {careers.email}
+            </a>
+            .
+          </p>
+          <p className="mt-3 max-w-md text-sm text-muted">
             Tus datos se usan solo para procesos de selección de Cimomet S.A. Para consultas comerciales usá{" "}
             <Link href="/contacto" className="font-semibold text-ink underline underline-offset-4">
               Contacto

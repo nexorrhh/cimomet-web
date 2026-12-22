@@ -81,7 +81,11 @@ export const mainNav = [
 export const careers = {
   href: "/trabaja-con-nosotros",
   label: "Trabajá con nosotros",
-  // Pendiente: casilla o sistema de selección de RR.HH. Provisorio: correo general.
+  // Formulario de Google que ya usa RR.HH. (enlace "Carga tu CV" de cimomet.ar, relevado 21/12/2026).
+  // Las respuestas alimentan la base de postulantes de Cimomet; no se guardan en este sitio.
+  formUrl: "https://forms.gle/Svhju42Hmn9hhvXD9",
+  formLabel: "Cargá tu CV",
+  // Alternativa si el formulario no carga.
   email: "administracion@cimomet.com.ar",
   verified: false,
 } as const;

@@ -31,8 +31,8 @@ export default function CalidadPage() {
   return (
     <>
       <PageHero
-        title="Calidad en cada etapa."
-        eyebrow="Calidad"
+        title="Calidad"
+        eyebrow="ISO 9001:2015"
         intro="Sistema de gestión certificado ISO 9001:2015 por DNV desde 2008. Trazabilidad y control desde el material hasta el despacho."
         crumbs={[{ label: "Calidad" }]}
         photoId={sitePhotos.qualityTanks}
@@ -41,7 +41,7 @@ export default function CalidadPage() {
       {isDev && qualityPending.length > 0 ? (
         <aside className="border-b border-amber-300 bg-amber-50">
           <div className="mx-auto max-w-7xl px-4 py-5 text-sm text-amber-950 sm:px-6">
-            <p className="font-bold">Faltan datos para completar esta página (aviso solo en desarrollo):</p>
+            <p className="font-semibold">Faltan datos para completar esta página (aviso solo en desarrollo):</p>
             <ul className="mt-2 list-disc space-y-1 pl-5">
               {qualityPending.map((p) => (
                 <li key={p}>{p}</li>
@@ -53,7 +53,7 @@ export default function CalidadPage() {
 
       {/* Sistema de gestión */}
       <section aria-labelledby="sgc-titulo" className="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-6 lg:grid-cols-[1fr_1.3fr] lg:gap-20 lg:py-28">
-        <SectionHeading eyebrow="Sistema de gestión" id="sgc-titulo" title="Un mismo estándar para toda la empresa.">
+        <SectionHeading eyebrow="Sistema de gestión" id="sgc-titulo" title="Sistema de gestión de la calidad">
           <p>{dept.paragraphs[1]}</p>
         </SectionHeading>
         <div className="reveal space-y-5 text-lg leading-relaxed text-muted">
@@ -78,7 +78,7 @@ export default function CalidadPage() {
       {qualityPolicy ? (
         <section aria-labelledby="politica-titulo" className="bg-paper">
           <div className="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-6 lg:grid-cols-[1fr_1.3fr] lg:gap-20">
-            <SectionHeading eyebrow="Política de calidad" id="politica-titulo" title="Nuestro compromiso.">
+            <SectionHeading eyebrow="Compromiso" id="politica-titulo" title="Política de calidad">
               <p className="text-sm">
                 Revisión {qualityPolicy.version} ({fmtMonth(qualityPolicy.approvedAt)}) · Aprobada por{" "}
                 {qualityPolicy.approvedBy}

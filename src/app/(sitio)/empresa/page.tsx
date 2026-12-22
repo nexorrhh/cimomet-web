@@ -8,6 +8,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { companyIntro, companyPlant, departments } from "@/content/company";
 import { sitePhotos } from "@/content/gallery";
 import { metrics } from "@/content/site";
+import { CountUp } from "@/components/count-up";
 
 export const metadata: Metadata = {
   title: "La Empresa",
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 
 const deptPhotos: Record<string, string> = {
   ingenieria: sitePhotos.engineering,
-  produccion: sitePhotos.workshop,
+  produccion: sitePhotos.production,
 };
 
 export default function EmpresaPage() {
@@ -28,16 +29,16 @@ export default function EmpresaPage() {
   return (
     <>
       <PageHero
-        title="Cuatro generaciones construyendo industria."
-        eyebrow="La empresa"
-        intro="Más de 60 años de continuidad institucional y productiva."
+        title="La empresa"
+        eyebrow="Cimomet S.A."
+        intro="Más de seis décadas de continuidad institucional y productiva en Rosario."
         crumbs={[{ label: "Empresa" }]}
         photoId={sitePhotos.esso}
       />
 
       {/* Historia */}
       <section className="mx-auto grid max-w-7xl gap-12 px-4 py-24 sm:px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-20 lg:py-32">
-        <SectionHeading eyebrow="Historia" title="Trabajo, calidad y cumplimiento.">
+        <SectionHeading eyebrow="Historia" title="Trabajo, calidad y cumplimiento">
           <p>
             Acero, cemento, energía, petróleo y gas: detrás de cada industria hay una obra de Cimomet.
             <Pending note="Validar trayectoria declarada y alcance por industria." />
@@ -57,7 +58,7 @@ export default function EmpresaPage() {
             <Photo id={sitePhotos.plant} sizes="(min-width: 1024px) 50vw, 100vw" className="aspect-[4/3]" />
           </div>
           <div>
-            <SectionHeading eyebrow="Infraestructura" id="planta-titulo" title="18.000 m² en el oeste de Rosario.">
+            <SectionHeading eyebrow="Infraestructura" id="planta-titulo" title="Planta industrial en Rosario">
               <p>
                 {companyPlant[0]}
                 <Pending note="Validar superficie e infraestructura." />
@@ -67,7 +68,9 @@ export default function EmpresaPage() {
               {metrics.map((m) => (
                 <div key={m.label} className="flex flex-col-reverse bg-surface py-5 pr-4">
                   <dt className="text-xs font-semibold uppercase tracking-widest text-muted">{m.label}</dt>
-                  <dd className="text-3xl font-extrabold tracking-tight">{m.value}</dd>
+                  <dd className="text-3xl font-semibold tracking-tight">
+                    <CountUp value={m.value} />
+                  </dd>
                 </div>
               ))}
             </dl>

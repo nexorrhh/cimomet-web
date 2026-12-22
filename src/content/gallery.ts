@@ -153,5 +153,6 @@ export const sitePhotos = {
   esso: "planta-esso-campana-tks-cliente-tagsa-2",
   engineering: "ingenieria-y-construccion-nave-barrick-gold-san-juan-1-scaled",
   workshop: "construccin-galerias-de-embarque-portuarias-scaled",
+  production: "construccion-y-pre-montaje-en-planta-del-primer-molino-de-molienda-fab",
   qualityTanks: "ingenieria-construccion-y-montaje-plta-adecoagro",
 } as const;

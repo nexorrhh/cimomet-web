@@ -79,7 +79,7 @@ export default async function ArticlePage(props: PageProps<"/conocimiento/[slug]
 
         {related.length > 0 ? (
           <aside className="mt-14 border-t border-line pt-8">
-            <h2 className="text-sm font-bold uppercase tracking-widest text-muted">Servicios relacionados</h2>
+            <h2 className="text-sm font-semibold uppercase tracking-widest text-muted">Servicios relacionados</h2>
             <ul className="mt-4 flex flex-wrap gap-3">
               {related.map((s) => (
                 <li key={s.slug}>
@@ -105,7 +105,7 @@ export default async function ArticlePage(props: PageProps<"/conocimiento/[slug]
       {others.length > 0 ? (
         <section aria-labelledby="mas" className="bg-surface">
           <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6">
-            <h2 id="mas" className="text-2xl font-extrabold">
+            <h2 id="mas" className="text-2xl font-semibold">
               Seguí leyendo
             </h2>
             <ul className="mt-8 grid gap-8 md:grid-cols-2">

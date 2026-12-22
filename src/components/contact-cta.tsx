@@ -11,17 +11,18 @@ export function ContactCta({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2"
   const { contact } = site;
   const Heading = headingLevel;
   return (
-    <section id="contacto" aria-labelledby="contacto-titulo" className="bg-surface">
+    <section id="contacto" aria-labelledby="contacto-titulo" data-slide data-slide-title="Contacto" className="bg-surface">
       <div className="mx-auto grid max-w-7xl gap-12 px-4 py-20 sm:px-6 lg:grid-cols-[1.2fr_1fr]">
         <div className="reveal">
-          <p className="text-xs font-bold uppercase tracking-widest text-brand">
-            Contacto · {site.name} · Rosario, Argentina
+          <p className="flex items-center gap-3 text-[0.7rem] font-semibold uppercase tracking-[0.24em] text-muted">
+            <span aria-hidden="true" className="h-px w-10 bg-brand" />
+            Contacto
           </p>
           <Heading
             id="contacto-titulo"
-            className="mt-4 text-4xl font-extrabold tracking-tight text-balance md:text-5xl"
+            className="mt-5 text-3xl leading-[1.12] font-medium tracking-[-0.02em] text-balance md:text-[2.75rem]"
           >
-            Hablemos de tu próximo proyecto.
+            Consultas y cotizaciones
           </Heading>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
             Escribinos con una breve descripción del proyecto, el alcance y los plazos
@@ -43,8 +44,8 @@ export function ContactCta({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2"
           </div>
         </div>
 
-        <div className="reveal border-t-4 border-brand bg-paper p-8 shadow-sm">
-          <h3 className="text-sm font-bold uppercase tracking-widest">
+        <div className="reveal border border-line bg-paper p-8">
+          <h3 className="text-sm font-semibold uppercase tracking-widest">
             Datos de contacto
             <Pending note={contact.note} />
           </h3>

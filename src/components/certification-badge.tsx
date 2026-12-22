@@ -15,7 +15,7 @@ export async function CertificationBadge({ className = "" }: { className?: strin
   return (
     <Link
       href="/calidad"
-      className={`group inline-flex items-center gap-4 bg-paper py-2.5 pr-5 pl-2.5 text-ink shadow-lg shadow-black/20 transition-transform hover:-translate-y-0.5 ${className}`}
+      className={`group inline-flex items-center gap-4 border border-line bg-paper py-2.5 pr-5 pl-2.5 text-ink shadow-lg shadow-black/10 transition-transform hover:-translate-y-0.5 ${className}`}
     >
       <Image
         src={certifierMark.src}
