@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 /**
  * Sistema de gestión de calidad: certificación y política.
  * Fuente: carpeta ISO/ entregada por Cimomet el 21/12/2026 (originales fuera de git).
@@ -33,7 +34,7 @@ export type QualityPolicy = {
 };
 
 export const certifierMark = {
-  src: "/calidad/dnv-iso-9001.png",
+  src: asset("/calidad/dnv-iso-9001.png"),
   width: 525,
   height: 525,
   alt: "Certificación del sistema de calidad DNV ISO 9001",
@@ -51,7 +52,7 @@ export const certification: Certification | null = {
   issuedAt: "2026-03-16",
   validFrom: "2026-04-11",
   expiresAt: "2029-04-10",
-  pdf: "/calidad/certificado-iso-9001-dnv-c595160.pdf",
+  pdf: asset("/calidad/certificado-iso-9001-dnv-c595160.pdf"),
   certifierMark,
 };
 
@@ -72,7 +73,7 @@ export const qualityPolicy: QualityPolicy | null = {
   version: "2",
   approvedAt: "2016-09",
   approvedBy: "Hernán Cimolai, Presidente",
-  pdf: "/calidad/politica-de-calidad-rev2.pdf",
+  pdf: asset("/calidad/politica-de-calidad-rev2.pdf"),
 };
 
 /** Faltantes visibles solo en desarrollo. */

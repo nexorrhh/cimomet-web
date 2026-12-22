@@ -16,6 +16,8 @@
 # next.js
 /.next/
 /out/
+# Versión estática para GitHub Pages (scripts/exportar-estatico.mjs)
+/.estatico*/
 
 # production
 /build

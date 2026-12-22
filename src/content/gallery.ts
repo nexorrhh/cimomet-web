@@ -5,6 +5,7 @@
  * Derechos de publicación de cada foto: pendientes de confirmar con Cimomet.
  */
 import raw from "./data/gallery.json";
+import { asset } from "@/lib/asset";
 
 export type CategorySlug =
   | "montaje"
@@ -53,7 +54,7 @@ function keyOf(t: string): string {
 
 export const photos: Photo[] = raw.map((p) => ({
   id: p.id,
-  src: p.src,
+  src: asset(p.src),
   width: p.width,
   height: p.height,
   title: cleanTitle(p.title),

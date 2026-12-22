@@ -16,6 +16,7 @@ import { sitePhotos } from "@/content/gallery";
 import { services, serviceHref } from "@/content/services";
 import { metrics } from "@/content/site";
 import { listNovedades } from "@/lib/novedades";
+import { asset } from "@/lib/asset";
 
 export default async function HomePage() {
   const latest = (await listNovedades()).slice(0, 3);
@@ -37,7 +38,7 @@ export default async function HomePage() {
           imgClassName="hero-zoom"
         />
         {/* Fragmento de 5 s del video de taller (corte por plasma y soldadura), sin sonido. */}
-        <BackgroundVideo src="/video/taller.webm" className="hero-parallax absolute inset-0 -z-20" />
+        <BackgroundVideo src={asset("/video/taller.webm")} className="hero-parallax absolute inset-0 -z-20" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/90 via-ink/45 to-ink/10" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/70 to-transparent" />
 
