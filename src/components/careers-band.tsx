@@ -7,10 +7,10 @@ export function CareersBand() {
   return (
     <section aria-labelledby="empleo-titulo" data-slide data-slide-title="Empleo" className="relative isolate overflow-hidden bg-ink text-white">
       <Photo
-        id={sitePhotos.welder}
+        id={sitePhotos.hero}
         sizes="100vw"
         alt=""
-        position="30% 30%"
+        position="60% 40%"
         className="reveal-zoom absolute! inset-0 -z-20"
       />
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/85 to-ink/20" />

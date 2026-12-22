@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArticleCard } from "@/components/article-card";
+import { BackgroundVideo } from "@/components/background-video";
 import { CountUp } from "@/components/count-up";
 import { CertificationBadge } from "@/components/certification-badge";
 import { CareersBand } from "@/components/careers-band";
@@ -27,14 +28,16 @@ export default async function HomePage() {
         data-slide-title="Inicio"
         className="relative isolate flex min-h-[min(calc(100svh-6.25rem),60rem)] flex-col justify-end overflow-hidden bg-ink text-white">
         <Photo
-          id={sitePhotos.hero}
+          id={sitePhotos.welder}
           sizes="100vw"
           preload
           alt=""
-          position="60% 40%"
+          position="30% 30%"
           className="hero-parallax absolute! inset-0 -z-20"
           imgClassName="hero-zoom"
         />
+        {/* Fragmento de 5 s del video de taller (corte por plasma y soldadura), sin sonido. */}
+        <BackgroundVideo src="/video/taller.webm" className="hero-parallax absolute inset-0 -z-20" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-ink/90 via-ink/45 to-ink/10" />
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/70 to-transparent" />
 

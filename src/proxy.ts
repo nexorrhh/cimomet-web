@@ -70,6 +70,6 @@ export async function proxy(request: NextRequest) {
 export const config = {
   // Todo menos archivos estáticos (JS/CSS, fotos e íconos): páginas, panel y API quedan protegidos.
   matcher: [
-    "/((?!_next/static|_next/image|_next/webpack-hmr|obras/|calidad/|logo-cimomet.png|favicon.ico|icon.png|apple-icon.png).*)",
+    "/((?!_next/static|_next/image|_next/webpack-hmr|obras/|calidad/|video/|logo-cimomet.png|favicon.ico|icon.png|apple-icon.png).*)",
   ],
 };

@@ -9,6 +9,8 @@ import { useEffect, useRef, useState } from "react";
  * - Las secciones más altas que la pantalla se recorren normalmente y recién al
  *   llegar a su final se pasa a la siguiente.
  * - Columna de puntos para saltar a cada sección.
+ * - Si el recorrido queda a mitad de camino (barra de desplazamiento, pestaña oculta,
+ *   recarga en caliente, etc.), al detenerse se acomoda en la sección más cercana.
  * En celulares y con "reducir movimiento" el desplazamiento sigue libre y nativo.
  */
 const HEADER = 100; // alto del encabezado fijo (6.25rem)
@@ -43,6 +45,16 @@ export function SlideNav() {
     let raf = 0;
     let animating = false;
     let lockUntil = 0;
+    let animEnd = 0; // hora en que la animación en curso debería haber terminado
+    let animTarget = 0;
+
+    const finish = (jumpTo?: number) => {
+      cancelAnimationFrame(raf);
+      if (jumpTo !== undefined) window.scrollTo({ top: jumpTo, behavior: "instant" });
+      animating = false;
+      lockUntil = performance.now() + 450; // absorbe la inercia del touchpad
+      root.classList.remove("slides-moving");
+    };
 
     const animateTo = (target: number) => {
       cancelAnimationFrame(raf);
@@ -52,19 +64,54 @@ export function SlideNav() {
       const duration = Math.min(1400, Math.max(950, 650 + Math.abs(dist) * 0.45));
       const start = performance.now();
       animating = true;
+      animEnd = start + duration;
+      animTarget = target;
       root.classList.add("slides-moving");
       const step = (now: number) => {
         const t = Math.min(1, (now - start) / duration);
         window.scrollTo({ top: from + dist * easeInOut(t), behavior: "instant" });
-        if (t < 1) {
-          raf = requestAnimationFrame(step);
-        } else {
-          animating = false;
-          lockUntil = performance.now() + 450; // absorbe la inercia del touchpad
-          root.classList.remove("slides-moving");
-        }
+        if (t < 1) raf = requestAnimationFrame(step);
+        else finish();
       };
       raf = requestAnimationFrame(step);
+    };
+
+    /** Si el navegador dejó de dibujar a mitad de camino, la animación no queda "colgada". */
+    const unstick = () => {
+      if (animating && performance.now() > animEnd + 400) finish(animTarget);
+    };
+
+    /** Tramos donde se puede quedar quieto: el inicio de cada sección, o todo el recorrido de una sección alta. */
+    const restRanges = () =>
+      els.map((el) => {
+        const top = topOf(el);
+        const span = el.offsetHeight - (window.innerHeight - HEADER);
+        return [top, span > 4 ? top + span : top] as const;
+      });
+
+    let settleTimer = 0;
+    const settle = () => {
+      if (!mq.matches || animating) return;
+      const y = window.scrollY;
+      const ranges = restRanges();
+      const lastEnd = ranges[ranges.length - 1][1];
+      if (y > lastEnd + 4) return; // pie de página: libre
+      if (ranges.some(([a, b]) => y >= a - 4 && y <= b + 4)) return;
+      let best = 0;
+      let bestDist = Infinity;
+      for (const [a, b] of ranges)
+        for (const p of [a, b]) {
+          const d = Math.abs(p - y);
+          if (d < bestDist) [best, bestDist] = [p, d];
+        }
+      animateTo(best);
+    };
+    const onScroll = () => {
+      window.clearTimeout(settleTimer);
+      settleTimer = window.setTimeout(settle, 220);
+    };
+    const onVisibility = () => {
+      if (document.hidden && animating) finish(animTarget);
     };
 
     const go = (i: number) => {
@@ -113,6 +160,7 @@ export function SlideNav() {
 
     const onWheel = (e: WheelEvent) => {
       if (!mq.matches || e.ctrlKey || Math.abs(e.deltaY) < 4) return;
+      unstick();
       const now = performance.now();
       if (animating || now < lockUntil) {
         e.preventDefault();
@@ -129,6 +177,7 @@ export function SlideNav() {
       const down = ["ArrowDown", "PageDown"].includes(e.key) || (e.key === " " && !e.shiftKey);
       const up = ["ArrowUp", "PageUp"].includes(e.key) || (e.key === " " && e.shiftKey);
       if (!down && !up) return;
+      unstick();
       if (animating) return e.preventDefault();
       if (move(down ? 1 : -1)) e.preventDefault();
     };
@@ -138,6 +187,8 @@ export function SlideNav() {
     mq.addEventListener("change", sync);
     window.addEventListener("wheel", onWheel, { passive: false });
     window.addEventListener("keydown", onKey);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    document.addEventListener("visibilitychange", onVisibility);
 
     const io = new IntersectionObserver(
       (entries) => {
@@ -149,7 +200,10 @@ export function SlideNav() {
 
     return () => {
       cancelAnimationFrame(raf);
+      window.clearTimeout(settleTimer);
       io.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      document.removeEventListener("visibilitychange", onVisibility);
       mq.removeEventListener("change", sync);
       window.removeEventListener("wheel", onWheel);
       window.removeEventListener("keydown", onKey);
